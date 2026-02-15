@@ -25,7 +25,7 @@ addon_info = {
 	# Translators: Long description to be shown for this add-on on add-on information from add-ons manager
 	"addon_description": _("Conjunto de utilidades para Windows"),
 	# version
-	"addon_version": "0.3.0",
+	"addon_version": "2026.02.15",
 	# Author(s)
 	"addon_author": u"Héctor J. Benítez Corredera <xebolax@gmail.com>, Marco Antonio Molina Leija (Marco ML)",
 	# URL for the add-on documentation support
