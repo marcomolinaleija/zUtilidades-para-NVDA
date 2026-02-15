@@ -26,16 +26,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import varGlobal
 from zLauncher import zl_modulo as zl
 from zNotes import zn_modulo as zn
-from comtypes.gen.ISimpleDOM import ISimpleDOMDocument
 import controlTypes
-# controlTypes module compatibility with old versions of NVDA
-if not hasattr(controlTypes, "Role"):
-	setattr(controlTypes, "Role", type('Enum', (), dict(
-	[(x.split("ROLE_")[1], getattr(controlTypes, x)) for x in dir(controlTypes) if x.startswith("ROLE_")])))
-	setattr(controlTypes, "State", type('Enum', (), dict(
-	[(x.split("STATE_")[1], getattr(controlTypes, x)) for x in dir(controlTypes) if x.startswith("STATE_")])))
-	setattr(controlTypes, "role", type("role", (), {"roleLabels": controlTypes.role._roleLabels}))
-# End of compatibility fixes
 sys.path.remove(os.path.dirname(os.path.abspath(__file__)))
 
 # For translationn
