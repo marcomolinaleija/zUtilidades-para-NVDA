@@ -27,9 +27,9 @@ addon_info = {
 	# version
 	"addon_version": "0.3.0",
 	# Author(s)
-	"addon_author": u"Héctor J. Benítez Corredera <xebolax@gmail.com>",
+	"addon_author": u"Héctor J. Benítez Corredera <xebolax@gmail.com>, Marco Antonio Molina Leija (Marco ML)",
 	# URL for the add-on documentation support
-	"addon_url": "https://github.com/hxebolax/zUtilidades-para-NVDA",
+	"addon_url": "https://github.com/marcomolinaleija/zUtilidades-para-NVDA",
 	# Documentation file name
 	"addon_docFileName": "readme.html",
 	# Minimum NVDA version supported (e.g. "2018.3.0", minor version is optional)
